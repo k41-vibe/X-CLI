@@ -1,3 +1,5 @@
+English | [日本語](README.ja.md)
+
 # Xcli
 
 A command-line client **and** terminal UI for **X (Twitter)**, built on the
